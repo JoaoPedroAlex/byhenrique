@@ -3,6 +3,8 @@ export const testimonials = [
         name: "John Purdy",
         date: "Oct 15 2026",
         rating: "5/5",
+        title: "Uma noite verdadeiramente especial",
+        titleEn: "A truly special evening",
         text: [
             "Chef Henrique did an amazing job the whole way through the process.",
             "We initially chose him because of the flexibility with the menu and how engaged he was.",
@@ -18,6 +20,8 @@ export const testimonials = [
     {
         name: "Raquel",
         location: "Portugal",
+        title: "Uma experiência memorável",
+        titleEn: "A memorable experience",
         text: [
             "O jantar não só correu muito bem, como superou as nossas expectativas. ",
             "O Chef Henrique foi pontual, extremamente simpático e muito profissional desde o primeiro momento. ",
@@ -33,6 +37,8 @@ export const testimonials = [
     {
         name: "Andrew",
         location: "United Kingdom",
+        title: "Como receber família perdida",
+        titleEn: "Like being welcomed by family",
         text: [
             "Imagine being welcomed home by a cousin you didn't know you had. ",
             "It's like that. ",
@@ -55,6 +61,8 @@ export const testimonials = [
     {
         name: "Alex",
         location: "United Kingdom",
+        title: "O começo perfeito da viagem",
+        titleEn: "The perfect start to our trip",
         text: [
             "We booked Hadi Henrique for our first night in Portugal on a group holiday, and it was the perfect start to our trip. ",
             "He prepared a fantastic three-course meal featuring local dishes, all beautifully presented and full of flavour. ",
@@ -65,6 +73,8 @@ export const testimonials = [
     {
         name: "Georgio",
         location: "Italy",
+        title: "Sem esforço, do início ao fim",
+        titleEn: "Effortless from start to finish",
         text: [
             "From our first conversation, Henrique made the entire process effortless. ",
             "He listened carefully to what we wanted, suggested ideas we would never have thought of ourselves, and created a menu that felt completely tailored to our group.",
@@ -79,6 +89,8 @@ export const testimonials = [
     {
         name: "Lina Zahara",
         location: "Kuwait",
+        title: "Um dos melhores momentos das férias",
+        titleEn: "A highlight of our holiday",
         text: [
             "Hiring Henrique was one of the best decisions we made during our holiday in Portugal.",
             "He arrived fully prepared, organised everything without any stress on our side, and transformed an ordinary evening into something truly special.",
@@ -93,6 +105,8 @@ export const testimonials = [
     {
         name: "João Pedro",
         location: "Portugal",
+        title: "Um serviço atento e pessoal",
+        titleEn: "Thoughtful and personal service",
         text: [
             "We booked Henrique for a family celebration and could not have been happier with the experience. ",
             "Communication before the event was excellent. He was flexible, responsive, and attentive to every detail. ",
@@ -107,6 +121,8 @@ export const testimonials = [
     {
         name: "Adam & Leo",
         location: "Australia",
+        title: "Muito mais do que uma refeição",
+        titleEn: "Far beyond a meal",
         text: [
             "We originally hired a private chef simply because we wanted to avoid restaurants, crowds, and the usual holiday hassle. ",
             "What we received was something far beyond a meal. Henrique completely exceeded our expectations. ",
@@ -129,6 +145,8 @@ export const testimonials = [
     {
         name: "Joseph & Ralph",
         location: "United Kingdom",
+        title: "No coração da nossa celebração",
+        titleEn: "At the heart of our celebration",
         text: [
             "Henrique didn’t just cook for our wedding, he brought the entire celebration to life. As a gay couple planning our special day, we wanted a private chef who would make everyone feel comfortable, welcomed and celebrated. From the moment he arrived, we knew we had made the right choice.",
             "Picture this: a bunch of LGBTQ+ guests, one big day, and a chef who had us laughing between courses. His dishes were as full of flavour as he is of passion, each plate crafted with care, generosity and attention to detail.",

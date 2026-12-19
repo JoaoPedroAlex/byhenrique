@@ -1343,6 +1343,16 @@ p {
   gap: 24px;
 }
 
+.testimonial-title {
+  color: var(--brand-dark);
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.25;
+  margin: 0;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
 .testimonial-text {
   font-size: 1.05rem;
   line-height: 1.7;
