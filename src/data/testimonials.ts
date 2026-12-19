@@ -1,5 +1,21 @@
 export const testimonials = [
     {
+        name: "John Purdy",
+        date: "Oct 15 2026",
+        rating: "5/5",
+        text: [
+            "Chef Henrique did an amazing job the whole way through the process.",
+            "We initially chose him because of the flexibility with the menu and how engaged he was.",
+            "Our group of 4 adults and 4 kids between 6 and 9 have been fortunate enough to enjoy some exceptional meals across the globe and I can confidently say this lands in the top 3.",
+            "The thought, care, preparation and quality was amazing.",
+            "We've never had these combinations of flavors and truly appreciate his unique take.",
+            "Beyond the food, Henrique is a genuine person and we enjoyed his company throughout the night.",
+            "He handled our kids well and was able to easily accommodate a special meal for them as well as everyone enjoyed.",
+            "Beyond that, there were loads of leftovers that we made into an additional 3 meals for everyone.",
+            "I'd highly recommend Henrique to anyone looking for a special evening, and would book him again in a heartbeat.",
+        ],
+    },
+    {
         name: "Raquel",
         location: "Portugal",
         text: [
